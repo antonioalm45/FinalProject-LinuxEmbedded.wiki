@@ -3,11 +3,11 @@ Smart Environmental Monitoring System (SEMS)
 # Overview
 The Smart Environmental Monitoring System (SEMS) is a low‑power embedded Linux device built on Buildroot or Yocto that collects and displays real‑time environmental data:
 
-Temperature
-Humidity
-Air Quality (VOC / CO₂)
-Light levels
-Optional: Motion detection or sound levels
+* Temperature
+* Humidity
+* Air Quality (VOC / CO₂)
+* Light levels
+* Optional: Motion detection or sound levels
 
 The system uses a hardware sensor board connected to an embedded Linux device (e.g., Raspberry Pi, BeagleBone, or ESP32‑Linux board) and exposes the data:
 
