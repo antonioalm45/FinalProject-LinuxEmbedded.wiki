@@ -1,9 +1,28 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
+Smart Environmental Monitoring System (SEMS)
 
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+The Smart Environmental Monitoring System (SEMS) is a low‑power embedded Linux device built on Buildroot or Yocto that collects and displays real‑time environmental data:
 
+Temperature
+Humidity
+Air Quality (VOC / CO₂)
+Light levels
+Optional: Motion detection or sound levels
+
+The system uses a hardware sensor board connected to an embedded Linux device (e.g., Raspberry Pi, BeagleBone, or ESP32‑Linux board) and exposes the data:
+
+via a local touchscreen UI, or
+via a web dashboard hosted on the device, or
+via MQTT/REST for IoT integration.
+
+This project demonstrates key embedded Linux concepts:
+
+Kernel configuration
+Device drivers / I2C / SPI communication
+Root filesystem customization
+Interaction with low-level hardware
+User-space applications in C or Python
+Buildroot/Yocto customization
 
 # Target Build System
 TBD: Mention whether you plan to use buildroot or Yocto.
