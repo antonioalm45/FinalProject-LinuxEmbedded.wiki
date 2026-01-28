@@ -43,26 +43,28 @@ TBD: Mention the new content you plan to cover with your assignment, separating 
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
 
 # Source Code Organization
+```text
 sems-project/
-├─ buildroot/                      # submódulo
+├─ buildroot/                        # submódulo
 ├─ br2-external/
 │  ├─ Config.in
 │  ├─ external.desc
 │  ├─ external.mk
 │  ├─ README.md
-│  ├─ configs/ 
-│  │   └─ sems_rpi4_sysv_defconfig 
-│  ├─ board/sems/ 
-│  │   ├─ overlays/ 
+│  ├─ configs/
+│  │   └─ sems_rpi4_sysv_defconfig
+│  ├─ board/sems/
+│  │   ├─ overlays/
 │  │   │   ├─ etc/motd
-│  │   │   └─ etc/init.d/S99sems        # SysV init script 
+│  │   │   └─ etc/init.d/S99sems      # SysV init script
 │  │   ├─ post-build.sh
-│  │   └─ post-image.sh                 # copia Image -> kernel8.img 
+│  │   └─ post-image.sh               # copia Image -> kernel8.img
 │  └─ package/sems-sensor-daemon/
 │      ├─ Config.in
 │      ├─ sems-sensor-daemon.mk
-│      └─ src/main.c                   # daemon en C
+│      └─ src/main.c                  # daemon en C
 └─ README.md
+```
 
 Buildroot or Yocto Repository will be hosted at [TBD]
 
