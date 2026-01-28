@@ -45,7 +45,23 @@ TBD: Mention the new content you plan to cover with your assignment, separating 
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
 
 # Source Code Organization
-TBD: Modify the content below:
+repo-main/             <-- Group repo
+  |-- buildroot/       <-- Buildroot external repo
+  |-- board/           <-- Hardware configs
+  |-- overlays/
+  |-- docs/            <-- Wiki pages
+
+repo-student1/         <-- Your individual repo
+  |-- sensors/
+  |-- web-ui/
+
+repo-student2/
+  |-- kernel/
+  |-- device-tree/
+
+repo-student3/
+  |-- networking/
+  |-- systemd/
 
 Buildroot or Yocto Repository will be hosted at [TBD]
 
