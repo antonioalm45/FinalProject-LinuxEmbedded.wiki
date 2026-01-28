@@ -71,8 +71,7 @@ ApplicationX code will be hosted in in a repository at [TBD]
 We request X additional repositories for application Y and Z.
 
 # Group Overview
-<img width="2764" height="804" alt="image" src="https://github.com/user-attachments/assets/824ac23b-97e9-4ce6-83b5-d2db7832d10c" />
-
+<img width="1824" height="1284" alt="image" src="https://github.com/user-attachments/assets/93aa9674-d14c-43e0-bb4e-d8b4adc5237c" />
 
 ## Team project members:
 
