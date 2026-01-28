@@ -50,14 +50,14 @@ sems-project/
 │  ├─ external.desc
 │  ├─ external.mk
 │  ├─ README.md
-│  ├─ configs/
-│  │   └─ sems_rpi4_sysv_defconfig
-│  ├─ board/sems/
-│  │   ├─ overlays/
+│  ├─ configs/ 
+│  │   └─ sems_rpi4_sysv_defconfig 
+│  ├─ board/sems/ 
+│  │   ├─ overlays/ 
 │  │   │   ├─ etc/motd
-│  │   │   └─ etc/init.d/S99sems        # SysV init script
+│  │   │   └─ etc/init.d/S99sems        # SysV init script 
 │  │   ├─ post-build.sh
-│  │   └─ post-image.sh                 # copia Image -> kernel8.img
+│  │   └─ post-image.sh                 # copia Image -> kernel8.img 
 │  └─ package/sems-sensor-daemon/
 │      ├─ Config.in
 │      ├─ sems-sensor-daemon.mk
