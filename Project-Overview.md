@@ -25,12 +25,10 @@ User-space applications in C or Python
 Buildroot/Yocto customization
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+Buildroot
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+Raspberry Pi 4
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
@@ -45,23 +43,26 @@ TBD: Mention the new content you plan to cover with your assignment, separating 
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
 
 # Source Code Organization
-repo-main/             <-- Group repo
-  |-- buildroot/       <-- Buildroot external repo
-  |-- board/           <-- Hardware configs
-  |-- overlays/
-  |-- docs/            <-- Wiki pages
-
-repo-student1/         <-- Your individual repo
-  |-- sensors/
-  |-- web-ui/
-
-repo-student2/
-  |-- kernel/
-  |-- device-tree/
-
-repo-student3/
-  |-- networking/
-  |-- systemd/
+sems-project/
+├─ buildroot/                      # submódulo
+├─ br2-external/
+│  ├─ Config.in
+│  ├─ external.desc
+│  ├─ external.mk
+│  ├─ README.md
+│  ├─ configs/
+│  │   └─ sems_rpi4_sysv_defconfig
+│  ├─ board/sems/
+│  │   ├─ overlays/
+│  │   │   ├─ etc/motd
+│  │   │   └─ etc/init.d/S99sems        # SysV init script
+│  │   ├─ post-build.sh
+│  │   └─ post-image.sh                 # copia Image -> kernel8.img
+│  └─ package/sems-sensor-daemon/
+│      ├─ Config.in
+│      ├─ sems-sensor-daemon.mk
+│      └─ src/main.c                   # daemon en C
+└─ README.md
 
 Buildroot or Yocto Repository will be hosted at [TBD]
 
@@ -70,7 +71,8 @@ ApplicationX code will be hosted in in a repository at [TBD]
 We request X additional repositories for application Y and Z.
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+<img width="1404" height="1404" alt="image" src="https://github.com/user-attachments/assets/ba82d277-7861-43ef-9f4c-203ef4c7ac08" />
+
 
 ## Team project members:
 
